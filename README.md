@@ -2,9 +2,16 @@
 
 **Go developer building compilers, developer tools and production integrations.**
 
-I like small, dependency-free software that is easy to read and hard to break — from a compiler backend written in pure Go to a zero-dependency client for Turkey's GİB e-Arşiv Portal.
+I like small, dependency-free software that is easy to read and hard to break — from a compiler backend written in pure Go to a zero-dependency client for Turkey's GİB e-Arşiv Portal, to a self-hosted savings finance core.
 
 ### Featured work
+
+#### [tranche](https://github.com/ugurkorkmaz/tranche)
+
+[![CI](https://github.com/ugurkorkmaz/tranche/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ugurkorkmaz/tranche/actions/workflows/ci.yml)
+[![Go 1.27.5](https://img.shields.io/badge/Go-1.27.5-00ADD8?logo=go&logoColor=white)](https://github.com/ugurkorkmaz/tranche)
+
+An open-source, self-hosted savings finance and pool core in one Go binary: double-entry ledger, policy-driven delivery planning, hybrid liquidity waterfall, collateral and default handling, gRPC/REST API, and a bilingual Flutter web console — six modules, six isolated PostgreSQL schemas, and no floats in money code.
 
 #### [QBE-Go](https://github.com/ugurkorkmaz/qbe-go) · [Playground](https://ugurkorkmaz.github.io/qbe-go/)
 
@@ -35,7 +42,7 @@ npm install meticon
 
 ### Toolbox
 
-Go · gRPC & gRPC-Gateway · Protobuf / Buf · SQLite · Svelte / SvelteKit · TypeScript · Docker · Kubernetes · Cloudflare Workers
+Go · gRPC & gRPC-Gateway · Protobuf / Buf · PostgreSQL · Flutter · SQLite · Svelte / SvelteKit · TypeScript · Docker · Kubernetes · Cloudflare Workers
 
 ### Connect
 
